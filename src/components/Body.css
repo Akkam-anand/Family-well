@@ -1,0 +1,224 @@
+/* ── Hero ── */
+.hero {
+  background: linear-gradient(135deg, #1a3c34 0%, #2d6a4f 60%, #52b788 100%);
+  padding: 80px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  min-height: 480px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 540px;
+  color: #fff;
+}
+
+.hero-tag {
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #95d5b2;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: "Georgia", serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.highlight {
+  color: #95d5b2;
+  font-style: italic;
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #b7e4c7;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+  background: #95d5b2;
+  color: #1a3c34;
+}
+
+.btn-outline {
+  border: 2px solid #95d5b2;
+  color: #95d5b2;
+}
+
+.hero-visual {
+  flex-shrink: 0;
+}
+
+.hero-blob {
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  animation: morph 6s ease-in-out infinite;
+}
+
+@keyframes morph {
+  0%, 100% { border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; }
+  50%       { border-radius: 40% 60% 45% 55% / 60% 40% 50% 50%; }
+}
+
+/* ── Shared section styles ── */
+.section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-title {
+  font-family: "Georgia", serif;
+  font-size: 2rem;
+  color: #1a3c34;
+  margin-bottom: 10px;
+}
+
+.section-sub {
+  color: #5c7c6a;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+/* ── Services ── */
+.services {
+  background: #f4faf6;
+  padding: 72px 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 24px;
+  border: 1px solid #d8ede0;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 28px rgba(26, 60, 52, 0.1);
+  transform: translateY(-4px);
+}
+
+.card-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a3c34;
+  margin-bottom: 8px;
+}
+
+.card-desc {
+  font-size: 0.92rem;
+  color: #5c7c6a;
+  line-height: 1.6;
+}
+
+/* ── About ── */
+.about {
+  padding: 72px 0;
+  background: #fff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-text p {
+  color: #4a6558;
+  line-height: 1.75;
+  margin-bottom: 16px;
+  font-size: 0.97rem;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.stat {
+  background: #f4faf6;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.stat-num {
+  display: block;
+  font-family: "Georgia", serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d6a4f;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.82rem;
+  color: #5c7c6a;
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+}
